@@ -22,13 +22,6 @@
       <a href="https://github.com/mustafacagri">Mustafa Çağrı Güven</a>
     </td>
     <td align="center">
-      <a href="https://github.com/gambling-addict">
-        <img src="https://avatars2.githubusercontent.com/u/179130175" width="100px;" alt="gambling-addict"/>
-      </a>
-      <br />
-      <a href="https://github.com/gambling-addict">gambling-addict</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/seniorvuejsdeveloper">
         <img src="https://avatars2.githubusercontent.com/u/147451557" width="100px;" alt="seniorvuejsdeveloper"/>
       </a>
@@ -63,8 +56,6 @@
       <br />
       <a href="https://github.com/ChiuMungZitAlexander">AMZ</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/itxcjm">
         <img src="https://avatars2.githubusercontent.com/u/39694377" width="100px;" alt="itxcjm"/>
@@ -72,6 +63,8 @@
       <br />
       <a href="https://github.com/itxcjm">新城旧梦</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/alex-oos">
         <img src="https://avatars2.githubusercontent.com/u/46887064" width="100px;" alt="alex-oos"/>
@@ -114,8 +107,6 @@
       <br />
       <a href="https://github.com/Denszh">Dorian</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/995william">
         <img src="https://avatars2.githubusercontent.com/u/59564933" width="100px;" alt="995william"/>
@@ -123,6 +114,8 @@
       <br />
       <a href="https://github.com/995william">Mr-吴</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/jiaoqianji">
         <img src="https://avatars2.githubusercontent.com/u/103246345" width="100px;" alt="jiaoqianji"/>
@@ -164,6 +157,13 @@
       </a>
       <br />
       <a href="https://github.com/myyezi">yezi</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/lanxinyou">
+        <img src="https://avatars2.githubusercontent.com/u/53325452" width="100px;" alt="lanxinyou"/>
+      </a>
+      <br />
+      <a href="https://github.com/lanxinyou">lanxinyou</a>
     </td>
   </tr>
 </table>
